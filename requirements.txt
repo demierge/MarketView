@@ -1,0 +1,10 @@
+fastapi
+pydantic
+uvicorn
+python-dotenv
+langchain-google-genai
+langgraph
+yfinance
+langchain
+langchain-core
+langfuse
